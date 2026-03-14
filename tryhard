@@ -6,7 +6,7 @@
 getgenv().HybridSettings = {
     run = "Mage",
     walk = "Mage",
-    jump = "Oldschool",
+    jump = "Toy",
     idle1 = "Toy",
     idle2 = "Toy",
     fall = "Toy",
